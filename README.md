@@ -15,4 +15,3 @@ Short how-to articles for common help desk issues. Each article lists what it ap
 | 9 | [Troubleshoot a Computer That Won't Turn On](09-computer-wont-turn-on.md) | Hardware |
 | 10 | [Handle a Suspicious (Phishing) Email](10-handling-a-suspicious-email.md) | Security |
 
-New articles start from [`_TEMPLATE.md`](_TEMPLATE.md).
